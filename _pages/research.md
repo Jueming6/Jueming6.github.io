@@ -15,6 +15,16 @@ We integrate artificial intelligence, formal methods, and optimization technique
 
 ## Resilience
 
+**[UAV trajectory tracking under GPS dropout](https://sajanbhujel.github.io/rl-pwc-flights/)**
+
+When GPS drops out, the onboard position estimate drifts and the flight controller follows that drifted estimate, pulling the vehicle off its planned route. We propose RL-PWC (Reinforcement Learning-Enhanced Predictive Waypoint Compensation), which keeps the existing estimator and controller unchanged and instead shifts the reference waypoints to offset the predicted drift. An LSTM predicts the drift from velocity and angular-rate data, and a reinforcement learning policy decides how much of that prediction to apply, with no additional sensors. The indoor flight test below shows a quadrotor with RL-PWC tracking a square route through a 2-second GPS dropout (shown in red).
+
+<figure style="margin: 0 0 2em 0;">
+  <video autoplay muted loop playsinline controls preload="metadata" style="max-width: 100%; height: auto; width: 1000px;">
+    <source src="rlpwc_real_flight_gps_status.mp4" type="video/mp4">
+  </video>
+</figure>
+
 **[UAV GPS spoofing attacks](https://ieeexplore.ieee.org/abstract/document/11032088)**
 
 UAV operational effectiveness heavily depends on the Global Positioning System (GPS), which provides real-time navigation essential for mission success. UAV reliance on GPS introduces potential vulnerabilities to spoofing attacks, where adversaries transmit fictitious signals to disrupt navigation. We propose RLDM-UAV (Reinforcement Learning-driven integrated Detection and Mitigation of UAV GPS spoofing attacks), a novel reinforcement learning framework integrating detection and mitigation to ensure resilient UAV navigation. 
