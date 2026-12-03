@@ -1,6 +1,8 @@
 ---
-title: "Facilities"
-permalink: /facilities/
+title: "Experiments"
+permalink: /experiments/
+redirect_from:
+  - /facilities/
 layout: single
 author_profile: true
 ---
@@ -22,25 +24,23 @@ The SLAM Lab develops and tests its own aerial and ground platforms.
 </style>
 
 <figure class="fac fac--photo">
-  <img src="slam-uav.jpg" alt="A SLAM Lab quadrotor with carbon-fiber arms and a 3D-printed body, next to its ground transmitter." loading="lazy" width="1800" height="1350">
+  <img src="/facilities/slam-uav.jpg" alt="A SLAM Lab quadrotor with carbon-fiber arms and a 3D-printed body, next to its ground transmitter." loading="lazy" width="1800" height="1350">
   <figcaption>A SLAM Lab quadrotor.</figcaption>
 </figure>
 
 <figure class="fac">
   <video autoplay muted loop playsinline controls preload="metadata" style="max-width:100%">
-  <source src="slam-uav-demo2-web.mp4" type="video/mp4">
+  <source src="/facilities/slam-uav-demo2-web.mp4" type="video/mp4">
 </video>
   <video autoplay muted loop playsinline controls preload="metadata">
-    <source src="flight1-onboard-pip-web.mp4" type="video/mp4">
-    Your browser does not support the video tag.
+    <source src="/facilities/flight1-onboard-pip-web.mp4" type="video/mp4">
   </video>
   <figcaption>Quadrotor flight tests inside the OU Drone Dome.</figcaption>
 </figure>
 
 <figure class="fac">
   <video autoplay muted loop playsinline controls preload="metadata">
-    <source src="ground-demo.mp4" type="video/mp4">
-    Your browser does not support the video tag.
+    <source src="/facilities/ground-demo.mp4" type="video/mp4">
   </video>
   <figcaption>Ground robot navigating an indoor environment.</figcaption>
 </figure>
