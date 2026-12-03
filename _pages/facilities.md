@@ -16,6 +16,7 @@ The SLAM Lab develops and tests its own aerial and ground platforms.
 .fac img, .fac video{ width:100%; display:block; border-radius:10px;
   border:1px solid var(--fac-line); }
 .fac video{ background:#000; }
+.fac video + video{ margin-top:1em; }
 .fac--photo{ max-width:420px; }
 .fac figcaption{ font-size:.82em; color:var(--fac-muted); margin-top:.55em; }
 </style>
@@ -29,7 +30,11 @@ The SLAM Lab develops and tests its own aerial and ground platforms.
   <video autoplay muted loop playsinline controls preload="metadata" style="max-width:100%">
   <source src="slam-uav-demo2-web.mp4" type="video/mp4">
 </video>
-  <figcaption>Quadrotor flight test inside the OU Drone Dome.</figcaption>
+  <video autoplay muted loop playsinline controls preload="metadata">
+    <source src="flight1-onboard-pip-web.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <figcaption>Quadrotor flight tests inside the OU Drone Dome.</figcaption>
 </figure>
 
 <figure class="fac">
