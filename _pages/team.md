@@ -11,7 +11,7 @@ We are looking for new students to join the lab! If you are interested, please e
 .team-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
   gap:1.5em 1.2em; margin:1em 0 2.2em; }
 .member{ text-align:center; }
-.member-photo{ width:130px; height:130px; border-radius:50%; margin:0 auto .7em;
+.member-photo{ width:130px; height:130px; border-radius:50%; margin:0 auto 11px;
   display:block; object-fit:cover; border:1px solid var(--global-border-color); }
 .member-photo--none{ display:flex; align-items:center; justify-content:center;
   background:rgba(127,127,127,.14); color:var(--global-text-color-light);
@@ -36,7 +36,7 @@ We are looking for new students to join the lab! If you are interested, please e
 
 <div class="team-grid">
   <div class="member">
-    <div class="member-photo member-photo--none" aria-hidden="true">SB</div>
+    <img class="member-photo" src="/team/sajan.jpg" alt="Sajan Bhujel" loading="lazy" width="130" height="130">
     <p class="member-name">Sajan Bhujel</p>
     <p class="member-role">Ph.D. Student</p>
     <p class="member-note">Joined August 2025</p>
@@ -53,8 +53,8 @@ We are looking for new students to join the lab! If you are interested, please e
 
 <div class="team-grid">
   <div class="member">
-    <div class="member-photo member-photo--none" aria-hidden="true">MP</div>
-    <p class="member-name">Minseok Park</p>
+    <img class="member-photo" src="/team/minseok.jpg" alt="Minseok Park" loading="lazy" width="130" height="130">
+    <p class="member-name"><a href="https://minseok-85.github.io/" target="_blank" rel="noopener">Minseok Park</a></p>
     <p class="member-role">Undergraduate Student</p>
     <p class="member-note">Exchange student at UND, from Hanyang University</p>
   </div>
