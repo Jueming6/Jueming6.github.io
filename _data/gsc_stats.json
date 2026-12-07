@@ -1,19 +1,19 @@
 {
-  "total_clicks": 2787,
+  "total_clicks": 2938,
   "total_countries": 34,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "countries": [
     {
       "name": "United States",
       "lat": 37.09,
       "lng": -95.71,
-      "clicks": 2076
+      "clicks": 2188
     },
     {
       "name": "Bangladesh",
       "lat": 23.68,
       "lng": 90.36,
-      "clicks": 332
+      "clicks": 346
     },
     {
       "name": "Japan",
@@ -25,7 +25,7 @@
       "name": "South Korea",
       "lat": 35.91,
       "lng": 127.77,
-      "clicks": 49
+      "clicks": 71
     },
     {
       "name": "Pakistan",
@@ -55,7 +55,7 @@
       "name": "India",
       "lat": 20.59,
       "lng": 78.96,
-      "clicks": 18
+      "clicks": 20
     },
     {
       "name": "Spain",
@@ -139,7 +139,7 @@
       "name": "Vietnam",
       "lat": 14.06,
       "lng": 108.28,
-      "clicks": 3
+      "clicks": 4
     },
     {
       "name": "China",
