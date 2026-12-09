@@ -134,6 +134,10 @@ I am an assistant professor in the <a href="https://www.ou.edu/coe/ame">School o
         <div class="desc">Our paper "<a href="https://ebooks.iospress.nl/doi/10.3233/FAIA230380">Reinforcement Learning with Reward Machines in Stochastic Games</a>" has been accepted to the 2023 European Conference on Artificial Intelligence (acceptance rate <b>24%</b>).</div>
         <div class="month">July</div>
       </li>
+      <li>
+        <div class="desc">Dr. Hu received her Ph.D. in Mechanical Engineering from <em>Arizona State University</em>!</div>
+        <div class="month">May</div>
+      </li>
     </ul>
   </div>
 
